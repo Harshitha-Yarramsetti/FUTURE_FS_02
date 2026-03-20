@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mini CRM</title>
+</head>
+
+<body>
+
+<h1>Client Lead Management</h1>
+
+<form id="leadForm">
+
+<input type="text" id="name" placeholder="Name" required>
+<input type="email" id="email" placeholder="Email" required>
+<input type="text" id="source" placeholder="Source">
+
+<select id="status">
+<option>New</option>
+<option>Contacted</option>
+<option>Converted</option>
+</select>
+
+<input type="text" id="notes" placeholder="Notes">
+
+<button type="submit">Add Lead</button>
+
+</form>
+
+<h2>Lead List</h2>
+<ul id="leadList"></ul>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
